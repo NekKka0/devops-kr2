@@ -6,5 +6,5 @@ COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 COPY app.py .
 USER app
-EXPOSE 8001
-CMD ["gunicorn", "--bind", "0.0.0.0:8001", "app:app"]
+EXPOSE 8003
+CMD ["gunicorn", "--bind", "0.0.0.0:8003", "app:app"]
