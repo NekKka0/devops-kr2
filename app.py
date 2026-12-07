@@ -1,3 +1,4 @@
+# KR2: Tolstikova
 import os
 import socket
 
